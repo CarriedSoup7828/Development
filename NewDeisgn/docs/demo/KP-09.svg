@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="720" viewBox="0 0 940 720" font-family="Segoe UI, sans-serif" font-size="17" fill="#173249"><rect width="940" height="720" fill="white"/>
+<text x="32" y="42" font-size="15" fill="#00766a">УЧЕБНЫЙ ПРИМЕР   /   ВЫМЫШЛЕННЫЕ ДАННЫЕ</text>
+<text x="32" y="86" font-size="28" fill="#173249">Коммерческое предложение № 09 от 19.09.2026</text>
+<text x="32" y="124" font-size="20" fill="#173249">Демо · Технолиния</text>
+<rect x="20" y="144" width="900" height="38" fill="#173249"/>
+<text x="32" y="170" font-size="16" fill="white">№</text>
+<text x="78" y="170" font-size="16" fill="white">Наименование</text>
+<text x="435" y="170" font-size="16" fill="white">Ед.</text>
+<text x="516" y="170" font-size="16" fill="white">Кол-во</text>
+<text x="592" y="170" font-size="16" fill="white">Цена, RUB</text>
+<text x="747" y="170" font-size="16" fill="white">Сумма, RUB</text>
+<rect x="20" y="182" width="900" height="34" fill="#edf5f6"/>
+<text x="32" y="205" font-size="17" fill="#173249">1</text>
+<text x="78" y="205" font-size="17" fill="#173249">Кран шаровой DN 100</text>
+<text x="435" y="205" font-size="17" fill="#173249">шт.</text>
+<text x="516" y="205" font-size="17" fill="#173249">6</text>
+<text x="592" y="205" font-size="17" fill="#173249">3088.57</text>
+<text x="747" y="205" font-size="17" fill="#173249">18531.42</text>
+<text x="32" y="239" font-size="17" fill="#173249">2</text>
+<text x="78" y="239" font-size="17" fill="#173249">Фильтр сетчатый DN 100</text>
+<text x="435" y="239" font-size="17" fill="#173249">шт.</text>
+<text x="516" y="239" font-size="17" fill="#173249">6</text>
+<text x="592" y="239" font-size="17" fill="#173249">2618.57</text>
+<text x="747" y="239" font-size="17" fill="#173249">15711.42</text>
+<rect x="20" y="250" width="900" height="34" fill="#edf5f6"/>
+<text x="32" y="273" font-size="17" fill="#173249">3</text>
+<text x="78" y="273" font-size="17" fill="#173249">Клапан обратный DN 100</text>
+<text x="435" y="273" font-size="17" fill="#173249">шт.</text>
+<text x="516" y="273" font-size="17" fill="#173249">6</text>
+<text x="592" y="273" font-size="17" fill="#173249">3860.71</text>
+<text x="747" y="273" font-size="17" fill="#173249">23164.26</text>
+<text x="32" y="307" font-size="17" fill="#173249">4</text>
+<text x="78" y="307" font-size="17" fill="#173249">Фланец плоский DN 100</text>
+<text x="435" y="307" font-size="17" fill="#173249">шт.</text>
+<text x="516" y="307" font-size="17" fill="#173249">6</text>
+<text x="592" y="307" font-size="17" fill="#173249">1460.36</text>
+<text x="747" y="307" font-size="17" fill="#173249">8762.16</text>
+<rect x="20" y="318" width="900" height="34" fill="#edf5f6"/>
+<text x="32" y="341" font-size="17" fill="#173249">5</text>
+<text x="78" y="341" font-size="17" fill="#173249">Прокладка фланцевая DN 100</text>
+<text x="435" y="341" font-size="17" fill="#173249">шт.</text>
+<text x="516" y="341" font-size="17" fill="#173249">6</text>
+<text x="592" y="341" font-size="17" fill="#173249">151.07</text>
+<text x="747" y="341" font-size="17" fill="#173249">906.42</text>
+<text x="32" y="375" font-size="17" fill="#173249">6</text>
+<text x="78" y="375" font-size="17" fill="#173249">Отвод 90° DN 100</text>
+<text x="435" y="375" font-size="17" fill="#173249">шт.</text>
+<text x="516" y="375" font-size="17" fill="#173249">6</text>
+<text x="592" y="375" font-size="17" fill="#173249">453.21</text>
+<text x="747" y="375" font-size="17" fill="#173249">2719.26</text>
+<rect x="20" y="386" width="900" height="34" fill="#edf5f6"/>
+<text x="32" y="409" font-size="17" fill="#173249">7</text>
+<text x="78" y="409" font-size="17" fill="#173249">Труба стальная DN 100</text>
+<text x="435" y="409" font-size="17" fill="#173249">м</text>
+<text x="516" y="409" font-size="17" fill="#173249">6</text>
+<text x="592" y="409" font-size="17" fill="#173249">1107.86</text>
+<text x="747" y="409" font-size="17" fill="#173249">6647.16</text>
+<text x="32" y="443" font-size="17" fill="#173249">8</text>
+<text x="78" y="443" font-size="17" fill="#173249">Компенсатор DN 100</text>
+<text x="435" y="443" font-size="17" fill="#173249">шт.</text>
+<text x="516" y="443" font-size="17" fill="#173249">6</text>
+<text x="592" y="443" font-size="17" fill="#173249">По запросу</text>
+<text x="747" y="443" font-size="17" fill="#173249">—</text>
+<rect x="20" y="454" width="900" height="34" fill="#edf5f6"/>
+<text x="32" y="477" font-size="17" fill="#173249">9</text>
+<text x="78" y="477" font-size="17" fill="#173249">Муфта соединительная DN 100</text>
+<text x="435" y="477" font-size="17" fill="#173249">шт.</text>
+<text x="516" y="477" font-size="17" fill="#173249">6</text>
+<text x="592" y="477" font-size="17" fill="#173249">587.5</text>
+<text x="747" y="477" font-size="17" fill="#173249">3525.0</text>
+<text x="32" y="511" font-size="17" fill="#173249">10</text>
+<text x="78" y="511" font-size="17" fill="#173249">Задвижка клиновая DN 100</text>
+<text x="435" y="511" font-size="17" fill="#173249">шт.</text>
+<text x="516" y="511" font-size="17" fill="#173249">6</text>
+<text x="592" y="511" font-size="17" fill="#173249">24842.86</text>
+<text x="747" y="511" font-size="17" fill="#173249">149057.16</text>
+<rect x="20" y="522" width="900" height="34" fill="#edf5f6"/>
+<text x="32" y="545" font-size="17" fill="#173249">11</text>
+<text x="78" y="545" font-size="17" fill="#173249">Комплект крепежа DN 100</text>
+<text x="435" y="545" font-size="17" fill="#173249">компл.</text>
+<text x="516" y="545" font-size="17" fill="#173249">6</text>
+<text x="592" y="545" font-size="17" fill="#173249">1275.71</text>
+<text x="747" y="545" font-size="17" fill="#173249">7654.26</text>
+<text x="32" y="579" font-size="17" fill="#173249">12</text>
+<text x="78" y="579" font-size="17" fill="#173249">Заглушка фланцевая DN 100</text>
+<text x="435" y="579" font-size="17" fill="#173249">шт.</text>
+<text x="516" y="579" font-size="17" fill="#173249">6</text>
+<text x="592" y="579" font-size="17" fill="#173249">2148.57</text>
+<text x="747" y="579" font-size="17" fill="#173249">12891.42</text>
+<text x="32" y="635" font-size="17" fill="#173249">НДС · Включён</text>
+<text x="32" y="670" font-size="17" fill="#173249">Доставка · Самовывоз</text>
+</svg>

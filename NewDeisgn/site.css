@@ -1,0 +1,284 @@
+/* Hallmark v2.0.0 | redesign: stage 1 | scope: app | theme: steel blue by request | Geologica + JetBrains Mono */
+/* waive 7b: selected white panels match the white source documents in the steel blue palette. */
+/* Critique: reserve the strongest contrast for the two prices and the source row. */
+@font-face {
+    font-family: Geologica;
+    src: url("fonts/geologica.ttf") format("truetype");
+    font-weight: 100 900;
+    font-display: swap;
+}
+@font-face {
+    font-family: "JetBrains Mono";
+    src: url("fonts/jetbrainsmono.ttf") format("truetype");
+    font-weight: 100 800;
+    font-display: swap;
+}
+:root {
+    --face: Geologica, "Segoe UI", sans-serif;
+    --digits: "JetBrains Mono", Consolas, monospace;
+    --page: #eef3f8;
+    --paper: #fff;
+    --ink: #142d43;
+    --quiet: #486176;
+    --line: #c8d5df;
+    --edge: #97aebe;
+    --blue: #155a94;
+    --deep: #0b426f;
+    --soft: #e3effb;
+    --pale: #f5f9fc;
+    --mat: #dae3ec;
+    --mark: #9bd7ff;
+    --warn: #804505;
+    --tint: #fff2d7;
+    --marker: #bc6500;
+    --wash: #ffbf001c;
+    --focus: #a24a00;
+    --success: #145849;
+    --shadow: 0 6px 20px #142d431c;
+    --gap: 16px;
+    --pad: 20px;
+    --radius: 8px;
+    --control: 38px;
+}
+* { box-sizing:border-box }
+[hidden] { display:none !important }
+html, body { overflow-x:clip }
+body { margin:0; background:var(--page); color:var(--ink); font:400 14px/1.46 var(--face); font-variant-numeric:tabular-nums }
+.wrap { width:min(96%, 1600px); margin:auto }
+h1, h2, p { margin:0 }
+h1, h2 { min-width:0; overflow-wrap:break-word; text-wrap:balance; font-weight:600; line-height:1.25 }
+h1 { font-size:22px }
+h2 { font-size:17px }
+strong, b { font-weight:600 }
+small, .small, footer { color:var(--quiet); font-size:13px }
+a, summary { color:var(--blue); cursor:pointer; text-decoration:none }
+a:hover, summary:hover { text-decoration:underline }
+a:active, summary:active { color:var(--deep) }
+:focus-visible, .drop:focus-within, .attachment:focus-within { outline:3px solid var(--focus); outline-offset:2px }
+input:focus-visible, select:focus-visible, .table-scroll:focus-visible { outline-offset:-3px }
+:where(button, input, select, .btn, .attachment) {
+    min-width:0; max-width:100%; min-height:var(--control); padding:8px 12px; font:inherit;
+    color:var(--ink); background:var(--paper); border:1px solid var(--edge); border-radius:6px;
+}
+button, .btn, .attachment, select { cursor:pointer }
+button, .btn, .attachment { display:inline-flex; align-items:center; justify-content:center; gap:8px; font-weight:500 }
+button:enabled:hover, .btn:hover, .attachment:hover, .drop:hover { border-color:var(--blue); color:var(--blue); background:var(--soft); text-decoration:none }
+button:enabled:active, .btn:active { background:var(--mat) }
+button:disabled { opacity:.55; cursor:not-allowed }
+button.main, button.on { background:var(--blue); color:var(--paper); border-color:var(--blue) }
+button.main:enabled:hover, button.on:enabled:hover { background:var(--deep); color:var(--paper) }
+button.main:enabled:active { background:var(--ink) }
+input::placeholder { color:var(--quiet); opacity:1 }
+.ico { width:18px; height:18px; flex:none; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; pointer-events:none }
+#code, #count, .measure strong, td.measure, .comparison strong, button[data-p],
+input:is([type=number], [name=num]), #result td:is(:first-child,:nth-child(n+4)) { font-family:var(--digits) }
+
+/* Shared navigation and review controls */
+header { background:var(--paper); border-bottom:1px solid var(--line) }
+.bar, .brand, nav, nav a, summary, .headline, .toolbar, .pager, .workbook, .row, .links, #query, #found, footer {
+    display:flex; align-items:center; gap:8px;
+}
+.bar { gap:clamp(20px,4vw,64px) }
+.brand { font-weight:650; font-size:19px; white-space:nowrap }
+.brand svg { width:30px; height:30px }
+.mark { fill:var(--blue) }
+.fold { fill:var(--mark) }
+.tick { fill:var(--paper) }
+nav { gap:clamp(16px,2vw,36px) }
+nav a, header summary { height:54px; white-space:nowrap; color:var(--quiet); font-weight:500 }
+nav a { position:relative }
+nav a:hover, nav [aria-current] { color:var(--blue); text-decoration:none }
+nav [aria-current]::after { content:""; position:absolute; inset:auto 0 -1px; height:3px; background:var(--blue) }
+header details { position:relative; margin-left:auto }
+summary::-webkit-details-marker { display:none }
+.hint { position:absolute; z-index:5; right:0; top:100%; width:min(430px,92vw); padding:16px; background:var(--paper); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow) }
+.hint p { margin-bottom:8px }
+.headline { gap:12px; flex-wrap:wrap; margin:20px 0 16px }
+#review .headline { margin:12px 0; min-height:28px }
+.badge { font-size:13px; color:var(--quiet) }
+.workbook { margin-left:auto; font-weight:500 }
+.toolbar { margin-bottom:12px }
+.control { position:relative; min-width:0 }
+.control .ico { position:absolute; left:12px; top:50%; transform:translateY(-50%); color:var(--quiet) }
+.control :is(input, select) { width:100%; padding-left:40px }
+.find { flex:1 }
+#group { width:clamp(220px,20vw,320px) }
+#clear { background:transparent; border-color:transparent; color:var(--quiet) }
+#clear:enabled:hover { color:var(--blue); background:var(--paper) }
+.pager { margin-left:clamp(8px,3vw,48px); gap:12px }
+#prev .ico { transform:rotate(180deg) }
+#count { min-width:9ch; text-align:center; font-size:13px; font-weight:500 }
+#empty { padding:36px; text-align:center; color:var(--quiet) }
+#saved { position:fixed; right:2%; bottom:16px; background:var(--success); padding:12px 20px; color:var(--paper); z-index:3; border-radius:var(--radius) }
+footer { flex-wrap:wrap; justify-content:space-between; gap:4px 12px; padding:8px 0; font-size:12px }
+footer a { font-weight:500 }
+
+/* Review workspace. Keep both scroll areas independent on short laptops. */
+main, .split { display:grid; gap:var(--gap); grid-template-columns:minmax(360px,36%) minmax(0,1fr) }
+article, section, .panel { min-width:0; overflow-wrap:anywhere; border:1px solid var(--line); border-radius:var(--radius); background:var(--paper) }
+article, section { height:max(390px,calc(100dvh - 196px)); overflow:auto; scrollbar-width:thin; scrollbar-color:var(--edge) var(--pale) }
+article, .panel { padding:var(--pad) }
+.row { gap:12px; flex-wrap:wrap }
+#code { font-size:15px; font-weight:650; color:var(--blue) }
+.row .label { color:var(--quiet); font-size:13px }
+article h1 { font-size:21px; margin:4px 0 12px }
+.warn { display:grid; grid-template-columns:20px minmax(0,1fr); gap:4px 8px; padding:8px 12px; background:var(--tint); color:var(--warn); border-radius:5px }
+.warn .ico { margin-top:2px }
+.warn p { grid-column:2; font-size:13px }
+.warn p:empty, .suggest p:empty { display:none }
+.suggest { margin-top:12px; line-height:1.45; overflow-wrap:anywhere }
+.suggest a { display:inline-block; margin-top:4px; font-size:13px; font-weight:500 }
+.comparison { display:grid; grid-template-columns:1fr auto; background:var(--pale); border-radius:5px; padding:8px 12px; color:var(--quiet); align-items:center; gap:4px 8px }
+.comparison .original, .comparison p { grid-column:1/-1; display:flex; flex-wrap:wrap; gap:2px 8px; align-items:baseline; justify-content:space-between }
+.comparison strong { font-size:18px; font-weight:600; color:var(--ink) }
+.comparison p, .comparison p strong { color:var(--blue); font-weight:600 }
+.comparison small { font-size:13px }
+.comparison a { margin:0; text-align:right }
+hr { border:0; border-top:1px solid var(--line); margin:12px 0 }
+.label { font-size:15px; font-weight:550 }
+.grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px 16px }
+article .grid { display:block; margin-top:8px }
+article .grid > div {
+    display:grid; grid-template-columns:minmax(0,42%) minmax(0,1fr);
+    align-items:baseline; gap:8px; padding:4px 0;
+}
+article .grid > div + div { border-top:1px solid var(--page) }
+article .grid strong { text-align:right }
+article .grid .full strong { font-weight:400 }
+.grid .full { grid-column:1/-1 }
+.grid strong { display:block; font-size:14px; font-weight:500 }
+.excel { border-top:1px solid var(--line); padding-top:12px; margin-top:12px; display:flex; align-items:flex-start; gap:8px }
+.excel .ico { color:var(--blue); margin-top:1px }
+.excel b { font-weight:500 }
+
+/* Document pane */
+.src { display:grid; grid-template-columns:24px minmax(0,1fr) auto; gap:4px 8px; align-items:center; padding:12px 16px; border-bottom:1px solid var(--line) }
+.src .filemark { grid-row:1/3; width:24px; height:26px; color:var(--blue) }
+.src h2 { grid-column:2; font-size:15px; overflow-wrap:anywhere }
+.src .links { grid-column:3; grid-row:1/3; justify-content:flex-end; max-width:360px }
+.links { flex-wrap:wrap }
+.links>* { font-size:13px; padding:4px 8px; min-height:34px }
+.links .ico { width:16px; height:16px }
+.src .small:last-child { grid-column:2/-1; font-size:12px }
+#picture { overflow:auto; padding:16px 4%; background:var(--mat); border-bottom:1px solid var(--line) }
+#picture img { width:100%; display:block; cursor:zoom-in; box-shadow:var(--shadow) }
+#picture img+img { margin-top:12px }
+#picture.big { padding:0 }
+#picture.big img { width:170%; cursor:zoom-out }
+.paper { position:relative }
+#picture.big .paper { width:170% }
+#picture.big .paper img { width:100% }
+.paper::after { content:""; position:absolute; left:2.12%; right:2.12%; top:var(--line-top); height:4.72%; pointer-events:none; background:var(--wash); outline:2px solid var(--marker) }
+.pdf { width:100%; height:65vh; border:0; display:block }
+.pad { padding:16px }
+.pad+.pad { border-top:1px solid var(--line) }
+.pad .links, .pad p { margin-top:8px }
+pre { white-space:pre-wrap; font:inherit; margin:12px 0 }
+table { border-collapse:collapse; width:100%; table-layout:fixed; margin:12px 0 }
+td, th { padding:8px 12px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top; overflow-wrap:anywhere }
+th { font-size:13px; font-weight:500; color:var(--quiet); background:var(--pale) }
+th[scope=row] { width:35% }
+tbody tr:hover > * { background:var(--soft) }
+td.measure, #result tr > :nth-child(n+4) { text-align:right }
+
+/* Import, entry and search */
+.split { grid-template-columns:minmax(0,1fr) minmax(0,1.25fr); align-items:start }
+.panel { margin-bottom:var(--gap) }
+.panel p { margin:12px 0; color:var(--quiet) }
+.panel p:last-child { margin-bottom:0 }
+.drop, .attachment { position:relative; color:var(--blue) }
+.drop { display:grid; place-content:center; justify-items:center; gap:12px; cursor:pointer; margin:16px 0; min-height:148px; border:1px dashed var(--blue); background:var(--pale); border-radius:6px }
+.drop .ico { width:30px; height:30px }
+.drop input, .attachment input { position:absolute; inset:0; width:100%; height:100%; opacity:0; cursor:pointer }
+.attachment { justify-content:start }
+#manual label { display:grid; gap:4px; margin-top:12px; font-size:13px; font-weight:500; min-width:0 }
+#manual .grid { row-gap:0 }
+.currency label { margin-bottom:4px }
+#manual input, #manual select { width:100%; font-size:14px; font-weight:400 }
+#manual small { display:inline-block; color:var(--warn); margin-top:8px }
+#detach { border:0; padding:0; margin-right:12px; color:var(--blue) }
+.more { margin:8px 0 12px }
+.more summary { font-weight:500; min-height:38px }
+.more summary::before { content:""; width:7px; height:7px; border:solid currentColor; border-width:0 2px 2px 0; transform:rotate(-45deg); margin:0 4px }
+.more[open] summary::before { transform:rotate(45deg) }
+.table-scroll { overflow:auto; max-height:45vh; margin:12px 0 }
+#result table { min-width:700px; margin:0 }
+#result th { position:sticky; top:0; background:var(--soft); color:var(--ink) }
+#result th:first-child { width:13% }
+#result th:nth-child(2) { width:28% }
+#result th:nth-child(3) { width:23% }
+#result td:first-child { color:var(--blue) }
+#result .partial { background:var(--tint); color:var(--warn); padding:8px 12px }
+#result button { margin:4px 12px 0 0 }
+#query, #found { flex-wrap:wrap }
+#found input, #query .find { flex:1; min-width:min(100%,250px) }
+#outgoing { display:block; padding:12px; border-radius:6px; background:var(--pale); overflow-wrap:anywhere }
+
+@media(min-width:941px) and (max-height:800px) {
+    article { padding:12px 16px }
+    article h1 { font-size:19px; margin:4px 0 8px }
+    .comparison { margin-top:8px; gap:4px 8px }
+    .excel { padding-top:8px; margin-top:8px }
+    hr { margin:8px 0 }
+    .src { padding:8px 12px; row-gap:0 }
+    #picture:not(.big) { padding-block:12px }
+}
+@media(max-width:1160px) {
+    :root { --gap:12px; --pad:16px }
+    .pager { margin-left:0; gap:8px }
+    .src:has(.links > :nth-child(3)) { grid-template-columns:24px minmax(0,1fr) }
+    .src .links:has(> :nth-child(3)) { grid-area:3/1/4/3; justify-content:start; margin-top:8px; max-width:none }
+    .src .small:last-child { grid-column:1/-1 }
+    .bar { gap:20px }
+    .toolbar { flex-wrap:wrap }
+    .toolbar .find { min-width:180px }
+}
+@media(max-width:940px) {
+    .bar { flex-wrap:wrap; gap:0; padding-top:8px }
+    nav { order:3; width:100%; justify-content:space-between }
+    nav a, header summary { height:42px }
+    .toolbar .find { order:-1; flex-basis:100% }
+    .toolbar .control:first-child { flex:1 }
+    #group { width:100% }
+    main, .split { grid-template-columns:minmax(0,1fr) }
+    article, section { height:auto; overflow:visible }
+    .wrap { width:94% }
+
+    #picture { padding:12px }
+    input, select, #manual input, #manual select { font-size:16px }
+}
+@media(max-width:650px) {
+    :root { --control:42px; --pad:14px }
+    nav { gap:8px; flex-wrap:wrap }
+    nav a, header summary { gap:4px; font-size:13px }
+    nav .ico { display:none }
+    .headline, #review .headline { gap:4px 8px; margin:12px 0 }
+    .headline h1, article h1 { font-size:19px }
+    .brand { font-size:17px }
+    .brand svg { width:26px; height:26px }
+    .workbook { margin:0; font-size:13px }
+    .pager { width:100%; justify-content:space-between }
+    .pager button { padding:4px 8px }
+    #clear { padding:8px }
+    .src { grid-template-columns:22px minmax(0,1fr); padding:12px }
+    .src .links { grid-area:3/1/4/3; margin-top:8px; justify-content:start }
+    .comparison { grid-template-columns:minmax(0,1fr) auto; padding:8px }
+    article .grid > div { grid-template-columns:minmax(0,46%) minmax(0,1fr) }
+    .comparison strong { font-size:16px }
+    .comparison a { font-size:12px }
+    .grid { column-gap:12px }
+    #query select { flex:1 1 40% }
+    #found input, #query .find { flex-basis:100% }
+    #picture { padding:8px }
+}
+@media(max-width:380px) {
+    nav a { font-size:12px }
+    .pager .ico, header summary .ico { display:none }
+    .comparison { grid-template-columns:minmax(0,1fr) }
+    .comparison a { text-align:left }
+    #manual .grid { grid-template-columns:minmax(0,1fr) }
+}
+@media(pointer:coarse) {
+    :root { --control:44px }
+    .links>* { min-height:44px }
+}

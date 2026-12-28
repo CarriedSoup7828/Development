@@ -1,0 +1,12 @@
+PyMuPDF==2.3
+Pillow==13.0.0
+numpy==2.5.5
+python-docx==1.2.0
+xlsxwriter==3.3.7
+playwright==1.66.1
+winrt-Windows.Media.Ocr==4!10.0.28000.3231
+winrt-Windows.Graphics.Imaging==4!10.0.28000.3231
+winrt-Windows.Globalization==4!10.0.28000.3231
+winrt-Windows.Foundation==4!10.0.28000.3231
+winrt-Windows.Foundation.Collections==4!10.0.28000.3231
+winrt-Windows.Storage.Streams==4!10.0.28000.3231

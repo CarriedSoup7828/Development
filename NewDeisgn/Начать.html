@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Вендор-лист · Проверка предложений</title>
+<link rel="stylesheet" href="./style.css">
+<header><strong>Вендор-лист</strong><span>Ручная проверка · 149 позиций</span>
+    <details>
+        <summary>Как проверить</summary>
+        <p>Откройте «Решения.xlsx» из распакованной папки. В столбце A найдите код карточки. Выберите решение в E и
+            запишите обоснование в F. Исправленные валюту, цену за единицу, единицу и НДС внесите в G–J. Если
+            подтверждения нет, выберите «Уточнить».</p>Здесь можно только сверять данные. Ответы сохраняйте в Excel. Для
+        перехода между карточками используйте стрелки ← и →.
+    </details>
+</header>
+<nav><select id="group" aria-label="Группа">
+        <option value="">Все группы · 149</option>
+    </select><input id="search" type="search" aria-label="Поиск" placeholder="Код, товар, поставщик или файл"><button
+        id="clear">Сбросить</button><button id="prev">← Назад</button><span id="count"></span><button class="main"
+        id="next">Далее →</button></nav>
+<div id="empty" hidden>Ничего не найдено. Измените запрос или сбросьте фильтр.</div>
+<main id="cards">
+    <article id="draft"></article>
+    <section id="doc"></section>
+</main>
+<footer>Внутренние материалы · 18.12.2026 · Ответы сохраняйте только в «Решения.xlsx»</footer>
+<script type="module" src="./app.js"></script>
+
+</html>

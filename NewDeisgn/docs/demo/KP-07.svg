@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="720" viewBox="0 0 940 720" font-family="Segoe UI, sans-serif" font-size="17" fill="#173249"><rect width="940" height="720" fill="white"/>
+<text x="32" y="42" font-size="15" fill="#00766a">УЧЕБНЫЙ ПРИМЕР   /   ВЫМЫШЛЕННЫЕ ДАННЫЕ</text>
+<text x="32" y="86" font-size="28" fill="#173249">Коммерческое предложение № 07 от 17.07.2026</text>
+<text x="32" y="124" font-size="20" fill="#173249">Демо · Трубный склад</text>
+<rect x="20" y="144" width="900" height="38" fill="#173249"/>
+<text x="32" y="170" font-size="16" fill="white">№</text>
+<text x="78" y="170" font-size="16" fill="white">Наименование</text>
+<text x="435" y="170" font-size="16" fill="white">Ед.</text>
+<text x="516" y="170" font-size="16" fill="white">Кол-во</text>
+<text x="592" y="170" font-size="16" fill="white">Цена, RUB</text>
+<text x="747" y="170" font-size="16" fill="white">Сумма, RUB</text>
+<rect x="20" y="182" width="900" height="34" fill="#edf5f6"/>
+<text x="32" y="205" font-size="17" fill="#173249">1</text>
+<text x="78" y="205" font-size="17" fill="#173249">Кран шаровой DN 65</text>
+<text x="435" y="205" font-size="17" fill="#173249">шт.</text>
+<text x="516" y="205" font-size="17" fill="#173249">48</text>
+<text x="592" y="205" font-size="17" fill="#173249">2168.57</text>
+<text x="747" y="205" font-size="17" fill="#173249">104091.36</text>
+<text x="32" y="239" font-size="17" fill="#173249">2</text>
+<text x="78" y="239" font-size="17" fill="#173249">Фильтр сетчатый DN 65</text>
+<text x="435" y="239" font-size="17" fill="#173249">шт.</text>
+<text x="516" y="239" font-size="17" fill="#173249">36</text>
+<text x="592" y="239" font-size="17" fill="#173249">1838.57</text>
+<text x="747" y="239" font-size="17" fill="#173249">66188.52</text>
+<rect x="20" y="250" width="900" height="34" fill="#edf5f6"/>
+<text x="32" y="273" font-size="17" fill="#173249">3</text>
+<text x="78" y="273" font-size="17" fill="#173249">Клапан обратный DN 65</text>
+<text x="435" y="273" font-size="17" fill="#173249">шт.</text>
+<text x="516" y="273" font-size="17" fill="#173249">24</text>
+<text x="592" y="273" font-size="17" fill="#173249">2710.71</text>
+<text x="747" y="273" font-size="17" fill="#173249">65057.04</text>
+<text x="32" y="307" font-size="17" fill="#173249">4</text>
+<text x="78" y="307" font-size="17" fill="#173249">Фланец плоский DN 65</text>
+<text x="435" y="307" font-size="17" fill="#173249">шт.</text>
+<text x="516" y="307" font-size="17" fill="#173249">12</text>
+<text x="592" y="307" font-size="17" fill="#173249">1025.36</text>
+<text x="747" y="307" font-size="17" fill="#173249">12304.32</text>
+<rect x="20" y="318" width="900" height="34" fill="#edf5f6"/>
+<text x="32" y="341" font-size="17" fill="#173249">5</text>
+<text x="78" y="341" font-size="17" fill="#173249">Прокладка фланцевая DN 65</text>
+<text x="435" y="341" font-size="17" fill="#173249">шт.</text>
+<text x="516" y="341" font-size="17" fill="#173249">54</text>
+<text x="592" y="341" font-size="17" fill="#173249">106.07</text>
+<text x="747" y="341" font-size="17" fill="#173249">5727.78</text>
+<text x="32" y="375" font-size="17" fill="#173249">6</text>
+<text x="78" y="375" font-size="17" fill="#173249">Отвод 90° DN 65</text>
+<text x="435" y="375" font-size="17" fill="#173249">шт.</text>
+<text x="516" y="375" font-size="17" fill="#173249">42</text>
+<text x="592" y="375" font-size="17" fill="#173249">318.21</text>
+<text x="747" y="375" font-size="17" fill="#173249">13364.82</text>
+<rect x="20" y="386" width="900" height="34" fill="#edf5f6"/>
+<text x="32" y="409" font-size="17" fill="#173249">7</text>
+<text x="78" y="409" font-size="17" fill="#173249">Труба стальная DN 65</text>
+<text x="435" y="409" font-size="17" fill="#173249">м</text>
+<text x="516" y="409" font-size="17" fill="#173249">30</text>
+<text x="592" y="409" font-size="17" fill="#173249">777.86</text>
+<text x="747" y="409" font-size="17" fill="#173249">23335.8</text>
+<text x="32" y="443" font-size="17" fill="#173249">8</text>
+<text x="78" y="443" font-size="17" fill="#173249">Компенсатор DN 65</text>
+<text x="435" y="443" font-size="17" fill="#173249">шт.</text>
+<text x="516" y="443" font-size="17" fill="#173249">18</text>
+<text x="592" y="443" font-size="17" fill="#173249">По запросу</text>
+<text x="747" y="443" font-size="17" fill="#173249">—</text>
+<rect x="20" y="454" width="900" height="34" fill="#edf5f6"/>
+<text x="32" y="477" font-size="17" fill="#173249">9</text>
+<text x="78" y="477" font-size="17" fill="#173249">Муфта соединительная DN 65</text>
+<text x="435" y="477" font-size="17" fill="#173249">шт.</text>
+<text x="516" y="477" font-size="17" fill="#173249">6</text>
+<text x="592" y="477" font-size="17" fill="#173249">412.5</text>
+<text x="747" y="477" font-size="17" fill="#173249">2475.0</text>
+<text x="32" y="511" font-size="17" fill="#173249">10</text>
+<text x="78" y="511" font-size="17" fill="#173249">Задвижка клиновая DN 65</text>
+<text x="435" y="511" font-size="17" fill="#173249">шт.</text>
+<text x="516" y="511" font-size="17" fill="#173249">48</text>
+<text x="592" y="511" font-size="17" fill="#173249">17442.86</text>
+<text x="747" y="511" font-size="17" fill="#173249">837257.28</text>
+<rect x="20" y="522" width="900" height="34" fill="#edf5f6"/>
+<text x="32" y="545" font-size="17" fill="#173249">11</text>
+<text x="78" y="545" font-size="17" fill="#173249">Комплект крепежа DN 65</text>
+<text x="435" y="545" font-size="17" fill="#173249">компл.</text>
+<text x="516" y="545" font-size="17" fill="#173249">36</text>
+<text x="592" y="545" font-size="17" fill="#173249">895.71</text>
+<text x="747" y="545" font-size="17" fill="#173249">32245.56</text>
+<text x="32" y="579" font-size="17" fill="#173249">12</text>
+<text x="78" y="579" font-size="17" fill="#173249">Заглушка фланцевая DN 65</text>
+<text x="435" y="579" font-size="17" fill="#173249">шт.</text>
+<text x="516" y="579" font-size="17" fill="#173249">24</text>
+<text x="592" y="579" font-size="17" fill="#173249">1508.57</text>
+<text x="747" y="579" font-size="17" fill="#173249">36205.68</text>
+<text x="32" y="635" font-size="17" fill="#173249">НДС · Без НДС</text>
+<text x="32" y="670" font-size="17" fill="#173249">Доставка · Включена в цену</text>
+</svg>

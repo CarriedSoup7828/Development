@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="no-referrer">
+    <title>Вендор-лист | Проверка предложений</title>
+    <meta name="description" content="Сверка позиций вендор-листа с коммерческими предложениями поставщиков.">
+    <link rel="stylesheet" href="site.css">
+    <script defer src="site.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="check" viewBox="0 0 24 24"><path d="M10 6h10M10 12h10M10 18h10M2 5l2 2 3-3M2 11l2 2 3-3M2 17l2 2 3-3"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></symbol>
+    <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></symbol>
+    <symbol id="help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 4.5 2.6q-1.5.8-1.5 2M12 17v.1"/></symbol>
+    <symbol id="glass" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="filter" viewBox="0 0 24 24"><path d="M3 5h18M6 12h12M9 19h6"/></symbol>
+    <symbol id="undo" viewBox="0 0 24 24"><path d="M3 4v6h6M3 10a9 9 0 1 1 1 7"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
+    <symbol id="sheet" viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5zM14 3v5h5M9 12l5 6m0-6-5 6"/></symbol>
+    <symbol id="file" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6M9 16h5"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></symbol>
+    <symbol id="open" viewBox="0 0 24 24"><path d="M14 3h7v7M11 13 21 3M10 5H4v15h15v-6"/></symbol>
+    <symbol id="bulb" viewBox="0 0 24 24"><path d="M9 17c0-4-4-4-4-9a7 7 0 0 1 14 0c0 5-4 5-4 9zM10 21h4"/></symbol>
+    <symbol id="upload" viewBox="0 0 24 24"><path d="M12 16V3M7 8l5-5 5 5M3 15v6h18v-6"/></symbol>
+</svg>
+<header>
+    <div class="wrap bar">
+        <div class="brand">
+            <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
+                <rect width="34" height="34" rx="10" class="mark"/>
+                <path d="M6 10h6l6 13h-6z" class="fold"/>
+                <path d="M12 23 22 9h6L17 25h-4z" class="tick"/>
+            </svg>Вендор-лист
+        </div>
+        <nav aria-label="Разделы">
+            <a href="#review"><svg aria-hidden="true" class="ico"><use href="#check"/></svg>Проверка</a>
+            <a href="#add"><svg aria-hidden="true" class="ico"><use href="#plus"/></svg>Добавление карточек</a>
+            <a href="#online"><svg aria-hidden="true" class="ico"><use href="#globe"/></svg>Поиск КП</a>
+        </nav>
+        <details>
+            <summary><svg aria-hidden="true" class="ico"><use href="#help"/></svg>Как проверить</summary>
+            <div class="hint">
+                <p>Для исходных позиций откройте «Решения.xlsx» из распакованной папки. Для добавленных скачайте «Новые позиции.csv». Каждая выгрузка CSV создаёт пустой бланк, сохраняйте заполненную копию отдельно. В столбце A найдите код карточки. Выберите решение в E и запишите обоснование в F. Исправленные валюту, цену за единицу, единицу и НДС внесите в столбцы с G по J. Если подтверждения нет, выберите «Уточнить».</p>
+                Ответы сохраняйте в рабочей копии бланка. Для перехода между карточками используйте стрелки ← и →.
+            </div>
+        </details>
+    </div>
+</header>
+<div class="wrap workspace">
+    <noscript>Для загрузки карточек включите JavaScript и запустите сайт через «Запустить.cmd».</noscript>
+    <div id="review" class="page">
+        <div class="headline">
+            <h1>Ручная проверка</h1><span id="amount" class="badge"></span>
+            <a href="Решения.xlsx" class="workbook" title="Бланк для исходных позиций"><svg aria-hidden="true" class="ico"><use href="#sheet"/></svg>Решения.xlsx</a>
+            <a class="workbook" id="newForm" hidden download="Новые позиции.csv" title="При каждой выгрузке создаётся пустой бланк"><svg aria-hidden="true" class="ico"><use href="#sheet"/></svg>Новый бланк CSV</a>
+        </div>
+        <div class="toolbar">
+            <label class="control"><svg aria-hidden="true" class="ico"><use href="#filter"/></svg>
+                <select id="group" name="group" aria-label="Группа"><option value="">Все группы</option></select>
+            </label>
+            <label class="control find"><svg aria-hidden="true" class="ico"><use href="#glass"/></svg>
+                <input id="search" autocomplete="off" name="search" type="search" aria-label="Поиск" placeholder="Код, товар, поставщик или файл">
+            </label>
+            <button type="button" id="clear"><svg aria-hidden="true" class="ico"><use href="#undo"/></svg>Сбросить</button>
+            <div class="pager">
+                <button type="button" id="prev"><svg aria-hidden="true" class="ico"><use href="#arrow"/></svg>Назад</button>
+                <span id="count" aria-live="polite"></span>
+                <button type="button" id="next" class="main">Далее<svg aria-hidden="true" class="ico"><use href="#arrow"/></svg></button>
+            </div>
+        </div>
+        <div id="empty" hidden>Ничего не найдено. Измените запрос или сбросьте фильтр.</div>
+        <div id="saved" hidden role="status"></div>
+        <main id="cards"><article id="draft" aria-label="Карточка позиции" tabindex="0">Загрузка карточек…</article><section id="doc" aria-label="Исходный документ" tabindex="0"></section></main>
+    </div>
+    <div id="add" class="page" hidden>
+        <div class="headline"><h1>Добавление карточек</h1></div>
+        <div class="split">
+            <div class="panel">
+                <h2>Считать из файла</h2>
+                <p>Выберите JSON с карточками или ZIP из TestGenerator с документом и изображениями страниц.</p>
+                <label class="drop"><svg aria-hidden="true" class="ico"><use href="#upload"/></svg><b>Выбрать JSON или ZIP</b>
+                    <input type="file" id="import" accept=".json,application/json,.zip">
+                </label>
+                <p>До подтверждения база не изменится. Коды для новых позиций можно оставить пустыми.</p>
+                <p>JSON до 12 МБ, ZIP до 100 МБ. Для JSON положите документы в папку docs заранее.</p>
+                <p>Для обезличивания оригиналов сначала запустите TestGenerator на своём компьютере.</p>
+            </div>
+            <form class="panel" id="manual">
+                <h2>Ввести вручную</h2>
+                <label>Наименование (обязательно)<input name="name" placeholder="Кран шаровой DN 15" required></label>
+                <label>Поставщик<input name="vendor" placeholder="Название компании"></label>
+                <div class="grid">
+                    <label>Цена за единицу<input name="price" type="number" min="0" step="any" placeholder="0,00"></label>
+                    <div class="currency"><label for="currency">Валюта</label><select id="currency" name="currency"><option>RUB</option><option>EUR</option><option>USD</option><option>CNY</option></select></div>
+                    <label>Количество<input name="quantity" type="number" min="0" step="any" placeholder="1"></label>
+                    <label>Единица<input name="unit" placeholder="шт."></label>
+                </div>
+                <label>Документ или фото (до 20 МБ)
+                    <span class="attachment"><svg aria-hidden="true" class="ico"><use href="#file"/></svg>
+                        <span id="attachmentName">Выбрать PDF, PNG или JPEG</span>
+                        <input type="file" id="document" accept=".pdf,.png,.jpg,.jpeg">
+                    </span>
+                </label>
+                <button type="button" id="detach" hidden>Убрать файл</button>
+                <small>Вложение копируется без обезличивания.</small>
+                <details class="more"><summary>Дополнительные поля</summary>
+                    <div class="grid">
+                        <label>Группа<input name="topic" placeholder="Проверка документа"></label>
+                        <label>Код<input name="num" placeholder="Автоматически"></label>
+                        <label>Дата<input type="date" name="date"></label>
+                        <label>Сумма строки<input name="total" type="number" min="0" step="any" placeholder="Авто"></label>
+                        <label>НДС<input name="vat"></label>
+                        <label>Доставка<input name="delivery"></label>
+                    </div>
+                    <label>Страница или строка<input name="loc"></label>
+                    <label>Описание<input name="specs"></label>
+                    <label>Вопрос для проверки<input name="question"></label>
+                    <label>Подсказка<input name="note"></label>
+                    <label>Открытая ссылка на КП<input name="link" type="url" placeholder="https://…"></label>
+                </details>
+                <button type="submit" class="main">Предпросмотр<svg aria-hidden="true" class="ico"><use href="#arrow"/></svg></button>
+            </form>
+        </div>
+        <div class="panel" id="result" aria-live="polite" hidden></div>
+    </div>
+    <div id="online" class="page" hidden>
+        <div class="headline"><h1>Поиск КП в интернете</h1></div>
+        <div class="panel">
+            <form id="query">
+                <label class="control find"><svg aria-hidden="true" class="ico"><use href="#glass"/></svg>
+                    <input aria-label="Запрос" name="term" type="search" placeholder="Товар, модель или артикул" maxlength="250" required>
+                </label>
+                <select name="type" aria-label="Тип документа"><option value="коммерческое предложение">КП</option><option value="прайс-лист">Прайс-лист</option><option value="счёт на оплату">Счёт</option></select>
+                <select name="format" aria-label="Формат"><option value="">Любой формат</option><option value="pdf">PDF</option><option value="xlsx">XLSX</option></select>
+                <select name="engine" aria-label="Поисковая система"><option>Яндекс</option><option>Google</option></select>
+                <button type="submit" class="main">Найти<svg aria-hidden="true" class="ico"><use href="#open"/></svg></button>
+            </form>
+            <p>Поиск откроется в новой вкладке. Во внешний поисковик уйдёт только запрос ниже. Не указывайте закрытые сведения.</p>
+            <output id="outgoing" for="query"></output>
+        </div>
+        <div class="panel">
+            <h2>Добавить найденное предложение</h2>
+            <p>Скопируйте открытую ссылку на документ. Она появится в черновике карточки. Сайт не скачивает файлы по ссылке.</p>
+            <form id="found"><input type="url" aria-label="Ссылка на найденное КП" required placeholder="https://…" name="url" pattern="https://.+">
+                <button type="submit">В карточку<svg aria-hidden="true" class="ico"><use href="#arrow"/></svg></button>
+            </form>
+        </div>
+    </div>
+    <footer><span>Внутренние материалы от 18.12.2026</span><span>Ответы по исходным позициям сохраняйте в «Решения.xlsx».</span> <a id="appendix" hidden download="Новые позиции.csv">Бланк для новых позиций (CSV)</a></footer>
+</div>
+</body>
+</html>
